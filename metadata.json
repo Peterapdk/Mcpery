@@ -1,0 +1,5 @@
+{
+  "name": "MCPblue",
+  "description": "A Mission Control dashboard for managing Model Context Protocol (MCP) servers, contexts, and configurations with a deep-space aesthetic.",
+  "requestFramePermissions": []
+}
